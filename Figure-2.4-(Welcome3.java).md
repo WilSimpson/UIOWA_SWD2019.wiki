@@ -7,8 +7,6 @@ When the program is run it starts at the main method in the main class Welcome3 
 ### Developer Documentation
 The main, and only, class Welcome3 has only one method which is the main method. It does not use, check for or require any run-time arguments. The main method only runs the system call to print a message to the console which is "Welcome to Java Programming" where each space is instead replaced with a new line. Then method immediately ends finishing the call to the main method.
 
-[**SOURCE CODE**](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/textbook_examples/ch02/fig02_04/src)
-
 UML Diagram:
 ```mermaid
 graph TB
@@ -24,3 +22,7 @@ graph TB
 
 end
 ```
+
+
+### Source Code
+[Click here to view the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/textbook_examples/ch02/fig02_04/src)
