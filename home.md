@@ -3,6 +3,7 @@ My goal is relearn my skills and proficiency in Java I had 5 years ago when I wa
 
 ## Oral Exam 1
 S27_MachineLearning_Hard
+
 S3_Barcodes_Hard
 
 `@todo: possibly change once final homework list is posted`
