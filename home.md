@@ -8,6 +8,4 @@ My goal is relearn my skills and proficiency in Java I had 5 years ago when I wa
 
 S3_Barcodes_Hard
 
-`@todo: possibly change once final homework list is posted`
-
 ## Oral Exam 2
