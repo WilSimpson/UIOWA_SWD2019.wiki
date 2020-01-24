@@ -4,8 +4,10 @@ My goal is relearn my skills and proficiency in Java I had 5 years ago when I wa
 [Figure 2.4 \(Welcome3.java\)](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/-/wikis/Figure-2.4-(Welcome3.java))
 
 ## Oral Exam 1
-[S27_MachineLearning_Hard](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/-/wikis/S27_MachineLearning_Hard)
+<ul>
+<li>[S27_MachineLearning_Hard](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/-/wikis/S27_MachineLearning_Hard)</li>
 
-S3_Barcodes_Hard
+<li>S3_Barcodes_Hard</li>
+</ul>
 
 ## Oral Exam 2
