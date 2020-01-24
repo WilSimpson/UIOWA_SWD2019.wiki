@@ -7,21 +7,7 @@ When the program is run it starts at the main method in the main class Welcome3 
 ### Developer Documentation
 The main, and only, class Welcome3 has only one method which is the main method. It does not use, check for or require any run-time arguments. The main method only runs the system call to print a message to the console which is "Welcome to Java Programming" where each space is instead replaced with a new line. Then method immediately ends finishing the call to the main method.
 
-UML Diagram:
-```mermaid
-graph TB
-
-  SubGraph1 --> Println
-  subgraph "Java JRE"
-    Println(println)
-  end  
-  
-  subgraph "class: Welcome3"
-  Main(start program) --> SubGraph1[main method]
-  SubGraph1[main method] --> Exit(exit program)
-
-end
-```
+UML Diagram: ![alt text1](https://i.imgur.com/QE3Dg92.png "UML Diagram")
 
 
 ### Source Code
