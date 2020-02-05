@@ -4,8 +4,7 @@
 
 Your task is to design a software scoreboard system that can handle a wide variety of sports.
 
-Construct a class hierarchy that allows you to score football, basketball, soccer, and hockey. You must provide an application that simulates several games (no user interaction necessary).
-
+Construct a class hierarchy that allows you to score football, basketball, soccer, and hockey.
 
 You must at a minimum include methods that:
 
