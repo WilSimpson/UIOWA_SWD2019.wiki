@@ -12,7 +12,7 @@ You should have a method to convert a letter to an index of the alphabet array, 
 Easy:           
 
 A simple way to encrypt text is to simply shift each letter forward by a given number, n. When n = 13, and using just letters, the message is:
-
+```
 Message:
 
 M E E T   M E   A T   T H R E E .
@@ -20,6 +20,8 @@ M E E T   M E   A T   T H R E E .
 Cipher text:
 
 Z R R G  Z R  N G  G U E R R .
+
+```
 
 You are to create a program to enter a message and the value of n, and then display the cipher text. You must also have a program that decrypts the cipher text given an n value.  
 
