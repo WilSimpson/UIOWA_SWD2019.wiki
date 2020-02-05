@@ -7,7 +7,7 @@ Your task is to design a software scoreboard system that can handle a wide varie
 Construct a class hierarchy that allows you to score football, basketball, soccer, and hockey.
 
 You must at a minimum include methods that:
-
+```
 set the teams
 get the teams
 get the scores for each team
@@ -20,6 +20,8 @@ get length of period
 get name of period (quarter, half, etc.)
 is the game over?
 winning team
+```
+
 Example demo application:
 ```Team hawk = new Team("Hawkeyes");
 Team dirt = new Team("Cyclones");
