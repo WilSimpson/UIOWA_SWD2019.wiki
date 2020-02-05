@@ -127,8 +127,8 @@ Note: if you are running python 3 (which you can check via opening a terminal an
 python3 -m http.server
 ```
 
-[Click Here to View JavaDocs](http://localhost:8000/wsimpson/IntellijProjects/wsimpson_swd/oral_exam1/S5_Scoreboard_Hard/doc/)
+[Click Here to View JavaDocs](http://localhost:8000/wsimpson/IntellijProjects/wsimpson_swd/oral_exam2/S5_Scoreboard_Hard/doc/)
 
 ### Source Code
 
-[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam1/S5_Scoreboard_Hard/src)
+[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam2/S5_Scoreboard_Hard/src)
