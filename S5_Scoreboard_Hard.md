@@ -2,7 +2,104 @@
 
 ### Problem Statement
 
+Your task is to design a software scoreboard system that can handle a wide variety of sports.
 
+Construct a class hierarchy that allows you to score football, basketball, soccer, and hockey. You must provide an application that simulates several games (no user interaction necessary).
+
+
+You must at a minimum include methods that:
+
+set the teams
+get the teams
+get the scores for each team
+addScore
+getScoringMethods
+start the game
+end the current period of play
+get the current period of play
+get length of period
+get name of period (quarter, half, etc.)
+is the game over?
+winning team
+Example demo application:
+```Team hawk = new Team("Hawkeyes");
+Team dirt = new Team("Cyclones");
+Game hyveeCyHawk = new Football(dirt, hawk);
+ScoringMethod touchdown = hyveeCyHawk.getScoringMethods().get(0);
+hyveeCyHawk.addScore(touchdown, hawk);
+```
+Construct a command line interface that allows a user to select the type of game from the hierarchy above, and interactively keep score of the game. Your interface should be written in a generic way using polymorphism. No credit will be granted for a user interface with game‐specific code. For example your Football class should not contain a method that prints out a portion of the user interface.
+Outputs to the screen and user input must ONLY exist in the main method or you will lose points.
+
+Example:
+```
+Select the type of game:
+1. Football
+2. Baseball
+3. Soccer
+4. Hockey
+Enter Choice: 1
+
+Enter Home Team: Cyclones 
+Enter Away Team: Hawkeyes
+Cyclones – 0, Hawkeyes – 0
+Current quarter: 1
+
+Menu:
+1. Cyclones touchdown
+2. Cyclones field goal
+3. Cyclones extra-point
+4. Cyclones two-point conversion
+5. Cyclones safety
+6. Hawkeyes touchdown
+7. Hawkeyes field goal
+8. Hawkeyes extra-point
+9. Hawkeyes two-point conversion
+10. Hawkeyes safety
+11. End quarter 
+Enter choice: 6
+
+Cyclones – 0, Hawkeyes – 6
+Current quarter: 1
+
+Menu:
+1. Cyclones touchdown
+2. Cyclones field goal
+3. Cyclones extra-point
+4. Cyclones two-point conversion
+5. Cyclones safety
+6. Hawkeyes touchdown
+7. Hawkeyes field goal
+8. Hawkeyes extra-point
+9. Hawkeyes two-point conversion
+10. Hawkeyes safety
+11. End quarter 
+Enter choice: 8
+```
+GAME CONTINUES UNTIL...
+```
+Cyclones – 2, Hawkeyes – 70
+Current quarter: 4
+
+Menu:
+1. Cyclones touchdown
+2. Cyclones field goal
+3. Cyclones extra-point
+4. Cyclones two-point conversion
+5. Cyclones safety
+6. Hawkeyes touchdown
+7. Hawkeyes field goal
+8. Hawkeyes extra-point
+9. Hawkeyes two-point conversion
+10. Hawkeyes safety
+11. End quarter 
+Enter choice: 11
+
+Game is over.
+Cyclones – 2, Hawkeyes – 70 
+Current quarter: Final 
+Winner: Hawkeyes
+```
 
 ### User Documentation
 
