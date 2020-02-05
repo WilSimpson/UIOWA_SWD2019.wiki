@@ -7,7 +7,7 @@ To see the values of random shapes and sizes with their calculated area and/or v
 ### Developer Documentation
 The program is static in the fact that no user input is required and the output is fixed. In the main class MyShapes the main method does all the heavy lifting. An array with one of each shape is defined. Each shape is initialized with random values afterwards the shapes are printed to the screen. The shape prints its name and if the shape is an instance of TwoDimensionalShape then just the area is printed. However if the shape is an instance of ThreeDimensionalShape then the surface area and volume are also printed. To have the shapes always have the same dimensions manually enter the dimensions of each shape that were initialized in the array.
 
-### UML
-[UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/blob/master/extra_credit/10-13_Shapes_Easy/UML.png)
+UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/extra_credit/10-13_Shapes_Easy/UML.png)
+
 ### Source Code
 [Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/extra_credit/10-13_Shapes_Easy/src)
