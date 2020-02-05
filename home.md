@@ -6,6 +6,7 @@ My goal is relearn my skills and proficiency in Java I had 5 years ago when I wa
 ## Oral Exam 1
 * [S27_MachineLearning_Hard](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/-/wikis/S27_MachineLearning_Hard)
 * [10-3_Shapes_Easy](10 13_Shapes_Easy)
+* [S102_OneTimePad_Easy](S102_OneTimePad_Easy)
 
 
 ## Oral Exam 2
