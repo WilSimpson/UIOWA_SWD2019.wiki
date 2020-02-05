@@ -104,8 +104,11 @@ Winner: Hawkeyes
 
 ### User Documentation
 
+When the program starts you will be asked to choose what game to simulate. Once you have chosen you will then choose a name for both teams. After a game with the given information will be created and you will be asked to input choices for the game. Choices include scoring for either team or ending the current period. Once the game has ended the results will be printed to the screen and the program will end. To simulate another game simply run the program again.
 
 ### Developer Documentation
+
+There are 4 hard coded games: `Basketball`, `Football`, `Hockey`, and `Soccer`. Each extend the `Game` class and have a single constructor that gives all the required information to the `Game` constructor and then creates and add scoring methods for that specific game. `Game` consists of 2 teams, which can initially null, a period which cannot and scoring methods which can be initially empty. `Game` has a bunch of public methods to edit and change the game state. Once a `Game` reaches a current period exceeding the total number of periods the game is considered over. `GameSimulator` runs a simluation for a game once the `GameSimulator#startSimulation()` method is called. It handles user input and output. Asks to select the type of game and the two teams. Then it asks to choose options from a list that effect the game state. If invalid input is given then nothing is simulated and input is asked for again. The simulation runs until the end of the simulated game is reached. which ends the call to `GameSimulator#startSimulation()` and exits the program.
 
 UML Diagram: ![UML Diagram](uploads/46376d5aa7d7d4fbe06194c9e50df368/Screenshot_from_2020-02-05_16-56-46.png)
 
