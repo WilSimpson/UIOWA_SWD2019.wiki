@@ -11,4 +11,4 @@ UML Diagram: ![alt text1](https://i.imgur.com/QE3Dg92.png "UML Diagram")
 
 
 ### Source Code
-[Click here to view the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/textbook_examples/ch02/fig02_04/src)
+[Click here to view the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/blob/master/textbook_examples/ch02/fig02_04/src/Welcome3.java)
