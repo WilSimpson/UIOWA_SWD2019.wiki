@@ -4,9 +4,9 @@ My goal is relearn my skills and proficiency in Java I had 5 years ago when I wa
 [Figure 2.4 \(Welcome3.java\)](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/-/wikis/Figure-2.4-(Welcome3.java))
 
 ## Oral Exam 1
-* [S5_Scoreboard_Hard](S5_Scoreboard_Hard)
 * [10-3_Shapes_Easy](10 13_Shapes_Easy)
 * [S102_OneTimePad_Easy](S102_OneTimePad_Easy)
 
 
 ## Oral Exam 2
+* [S5_Scoreboard_Hard](S5_Scoreboard_Hard)
