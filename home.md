@@ -6,7 +6,7 @@ My goal is relearn my skills and proficiency in Java I had 5 years ago when I wa
 ## Oral Exam 1
 * [S102_OneTimePad_Easy](S102_OneTimePad_Easy)
 * [S4_ChangeComputation_Medium](S4_ChangeComputation_Medium)
-
+* [12-14_GuessNumber_Medium](12-14_GuessNumber_Medium)
 
 ## Oral Exam 2
 * [10-3_Shapes_Easy](10 13_Shapes_Easy)
