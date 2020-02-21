@@ -8,7 +8,7 @@
 ### Developer Documentation
 
 
-UML Diagram: ![UML Diagram](uploads/452524ed20a7982928cb813788c904f6/Screenshot_from_2020-02-07_18-24-32.png)
+UML Diagram: ![UML Diagram](uploads/81d8a157de8055a2ebc5f158f9a12f56/uml.png)
 
 ### JavaDocs
 
