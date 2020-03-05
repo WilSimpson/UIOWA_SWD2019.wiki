@@ -6,7 +6,7 @@
 
 ### Developer Documentation
 
-UML Diagram: ![UML Diagaram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam1/12-14_GuessNumber_Medium/doc/UML.png)
+UML Diagram: ![UML Diagaram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam1/12-14_GuessNumber_Medium/doc/UML.png)
 
 ### JavaDocs
 
