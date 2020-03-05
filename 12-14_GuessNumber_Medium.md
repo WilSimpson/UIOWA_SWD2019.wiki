@@ -6,7 +6,7 @@
 
 ### Developer Documentation
 
-UML Diagram: ![UML Diagaram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam1/2-14_GuessNumber_Medium/doc/UML.png)
+UML Diagram: ![UML Diagaram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam1/12-14_GuessNumber_Medium/doc/UML.png)
 
 ### JavaDocs
 
@@ -27,4 +27,4 @@ python3 -m http.server
 
 ### Source Code
 
-[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam1/2-14_GuessNumber_Medium/src)
+[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam1/12-14_GuessNumber_Medium/src)
