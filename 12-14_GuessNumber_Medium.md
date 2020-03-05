@@ -6,7 +6,7 @@
 
 ### Developer Documentation
 
-UML Diagram: ![UML Diagaram](uploads/690e3c004763f9eeff634ed46ef33837/Screenshot_from_2020-02-08_13-12-08.png)
+UML Diagram: ![UML Diagaram](http://localhost:8000/wsimpson/IntellijProjects/wsimpson_swd/oral_exam1/2-14_GuessNumber_Medium/doc/UML.png)
 
 ### JavaDocs
 
@@ -23,8 +23,8 @@ Note: if you are running python 3 (which you can check via opening a terminal an
 python3 -m http.server
 ```
 
-[Click Here to View JavaDocs](http://localhost:8000/wsimpson/IntellijProjects/wsimpson_swd/oral_exam1/22-7_RandomCircle_Easy/doc/)
+[Click Here to View JavaDocs](http://localhost:8000/wsimpson/IntellijProjects/wsimpson_swd/oral_exam1/2-14_GuessNumber_Medium/doc/)
 
 ### Source Code
 
-[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam1/22-7_RandomCircle_Easy/src)
+[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam1/2-14_GuessNumber_Medium/src)
