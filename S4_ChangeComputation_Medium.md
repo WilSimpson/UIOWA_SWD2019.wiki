@@ -18,7 +18,7 @@ Initialize the number of available currency units to be random numbers between 0
 
 ### Developer Documentation
 
-UML Diagram: ![UML Diagram](uploads/1f926f1400bf9e29d0332b1a54822255/Screenshot_from_2020-02-07_18-00-19.png)
+UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam1/S4_ChangeComputation_Medium/doc/UML.png)
 
 ### JavaDocs
 
@@ -35,7 +35,7 @@ Note: if you are running python 3 (which you can check via opening a terminal an
 python3 -m http.server
 ```
 
-[Click Here to View JavaDocs](http://localhost:8000/wsimpson/IntellijProjects/wsimpson_swd/oral_exam1/S4_ChangeComputation_Medium/doc/)
+[Click Here to View JavaDocs](http://localhost:8000/wsimpson_swd/oral_exam1/S4_ChangeComputation_Medium/doc/)
 
 ### Source Code
 
