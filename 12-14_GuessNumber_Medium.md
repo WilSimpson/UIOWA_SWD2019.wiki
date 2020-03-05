@@ -23,7 +23,7 @@ Note: if you are running python 3 (which you can check via opening a terminal an
 python3 -m http.server
 ```
 
-[Click Here to View JavaDocs](http://localhost:8000/wsimpson_swd/oral_exam1/2-14_GuessNumber_Medium/doc/)
+[Click Here to View JavaDocs](http://localhost:8000/wsimpson_swd/oral_exam1/12-14_GuessNumber_Medium/doc/)
 
 ### Source Code
 
