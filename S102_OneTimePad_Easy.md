@@ -32,7 +32,7 @@ To start encrypting simply run the program. The program will ask for a message t
 ### Developer Documentation
 The program consists of 2 main classes `OneTimePad` and `Encrypter`. The `Encrypter` class handles all of the encrypting and shifting of the letters. All chars that can be encrypted are within the alphabet in this class and if a character is not within the alphabet it will not be shifted. The `OneTimePad` class handles user input and starting the encryption. It's starts from the `run()` method and starts asking for inputs. If and input is invalid it rejects it and asks for the same input again. `OneTimePadDriver` simply creates an instance of OneTimePad and runs the program.
 
-UML Diagram: ![UML Diagram](uploads/ab1a813654d1a3dd77ccea4fe687d2ee/Screenshot_from_2020-02-05_17-02-21.png)
+UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam1/S102_OneTimePad_Easy/doc/UML.png)
 
 ### JavaDocs
 
@@ -49,7 +49,7 @@ Note: if you are running python 3 (which you can check via opening a terminal an
 python3 -m http.server
 ```
 
-[Click Here to View JavaDocs](http://localhost:8000/wsimpson/IntellijProjects/wsimpson_swd/oral_exam1/10-13_Shapes_Easy/doc/)
+[Click Here to View JavaDocs](http://localhost:8000/wsimpson_swd/oral_exam1/10-13_Shapes_Easy/doc/)
 
 ### Source Code
 
