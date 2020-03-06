@@ -49,7 +49,7 @@ Note: if you are running python 3 (which you can check via opening a terminal an
 python3 -m http.server
 ```
 
-[Click Here to View JavaDocs](http://localhost:8000/wsimpson_swd/oral_exam1/10-13_Shapes_Easy/doc/)
+[Click Here to View JavaDocs](http://localhost:8000/wsimpson_swd/oral_exam1/S102_OneTimePad_Easy/doc/)
 
 ### Source Code
 
