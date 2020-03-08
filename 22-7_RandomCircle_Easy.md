@@ -1,12 +1,13 @@
 [Portfolio Home Page](Home)
 
 ### Problem Statement
+Write a program that displays a circle of random size and calculates and displays the area, radius, diameter and circumference. Use the following equations: diameter = 2 x radius, area = π x radius^2, circumference = 2 x π x radius. Use the constant Math.PI for pi (π). All drwaing should be done on a subclass of JPanel, and the results of the calculations should be displayed in a read-only JTextArea.
 
 ### User Documentation
-
+To run the program and generate a random circle with it's properties displayed run the main class `RandomCircleDriver`. Once compiled and ran the program will display a random circle and it's properties. To generate a new circle do File -> New Circle or the keyboard shortcut Ctrl + N.
 
 ### Developer Documentation
-
+The program starts in the `RandomCircleDriver` class and creates a new instance of `RandomCircle` which extends `JFrame` and uses the `CirclePanel` class which extends `JPanel` to handle drawing of the circles. `RandomCircle` sets up the frame, layout, menu, action listeners and creates a new instance of `MyCircle`. To show the frame and finish initialization the `run()` method must be called inside the class. `CirclePanel` handles the drawing via calls to `paintComponent(Graphics)` and creation of the `MyCircle` instances  through initialization or calls to `generateNewCircle()`. `MyCircle` constructor creates a new circle with a minimum and maximum radius between `MIN_RADIUS` and `MAX_RADIUS` defined in the class. The methods such as `getRadius()`, `getDiameter(), `getArea()` and `getCircumference()` calculate these properties for the given radius.
 
 UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam1/22-7_RandomCircle_Easy/doc/UML.png)
 
