@@ -68,8 +68,8 @@ The Shipping Dock nodes will fill up the buffers to the trucks as there is room 
 The trucks perform the following sequence:
 1. Read from their input buffer until they have received 4 deliveries or receive notification that there are no more deliveries.  On each delivery, they must append the truck number for tracking purposes.
 2. For each of the four deliveries (or less if the "no more deliveries" notification was received), do the following:
-  1. Sleep for 0-10 seconds.  This period must be decided randomly.
-  2. Print out the information on the shipping order to the screen
+    1. Sleep for 0-10 seconds.  This period must be decided randomly.
+    2. Print out the information on the shipping order to the screen
 
 The truck also must also print out a message to the screen after it has received the “no more deliveries” notification and delivered its last order indicating that it is done delivering.  This message should specify the truck’s number and the number of its associated shipping center.
 
