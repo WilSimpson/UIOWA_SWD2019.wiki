@@ -1,8 +1,10 @@
 [Portfolio Home Page](Home)
 
 ### Problem Statement
+Modify Exercise 28.13 to allow the client to modify the contents of the file and send the file back to the server for storage. The user can edit the file in a JTextArea, then click a save changes button to send the file back to the server.
 
 ### User Documentation
+
 
 ### Developer Documentation
 UML Diagram:
