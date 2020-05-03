@@ -1,7 +1,13 @@
 [Portfolio Home Page](Home)
 
 ### Problem Statement
+`words.dat` the document contains 5,757 unique five letter words. Two words will be considered related (connected by an edge) if they have an edit distance of one (if they differ by one and only one letter). Create an adjacency list from the given dataset. Then create two functions that use DFS and BFS respectively that find the largest connected set of vertices as well as printing out something that demonstrates the differences in the search algorithm of the two algorithms. Then using this subset find the minimum spanning tree (MST) using Prim's algorithm and print out the total weight of the MST. The weight between to edges is defined as
 
+```
+Weight = MIN(magnitude(w1), magnitude(w2))
+```
+
+Where w1 and w2 are two connected words and the magnitude of a word is defined as the sum of the characters when cast to integer values. To get the integer value of the character, use `Character.getNumericvalue()`.
 ### User Documentation
 
 ### Developer Documentation
