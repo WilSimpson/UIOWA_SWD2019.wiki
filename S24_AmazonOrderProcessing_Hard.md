@@ -1,7 +1,7 @@
 [Portfolio Home Page](Home)
 
 ### Problem Statement
-Using ArrayBlockingQueue (which was discussed in class) as a buffer, you will construct a program that will emulate the processing of an order from Amazon.com (or any online order) from when you place the order to when it gets put on the truck for delivery to your home.
+Using ArrayBlockingQueue as a buffer, you will construct a program that will emulate the processing of an order from Amazon.com (or any online order) from when you place the order to when it gets put on the truck for delivery to your home.
 
 Your program will be structured as shown in the tree below:
 ![Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam2/S24_AmazonOrderProcessing_Hard/doc/Amazon_Order_Illustration.jpg)
@@ -84,7 +84,7 @@ The Shipping order information printed to the screen must include the following 
 * Delivery Truck the order was delivered on
 
 #### Important Requirements
-* Your program MUST be multi-threaded or you will not meet the homework requirements for Oral Exam 2.
+* The program must be multi-threaded.
 * The program must not continue on indefinitely.  All threads must stop on their own once all orders have been processed.  All orders received must be delivered.
 * Only the Delivery Truck nodes should print to the screen and they should print ONLY what is specified in their specifications. This requirement is to allow us to grade this problem easily.
 
