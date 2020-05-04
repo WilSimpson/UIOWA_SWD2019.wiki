@@ -116,6 +116,8 @@ Each non-abstract `Node` is implemented as described above.
 
 Both `Node` and `Buffer` implement anonymous types which are used to processes items through the `Buffer`. In this case `Order`'s are being passed through the `Buffer` and `Node`'s.
 
+`AmazonOrderProcessor` sets up buffer and node ordering as described in the problem statement and adds each node to a `ExecutorServer` thread pool which processes each `Node` on multiple threads.
+
 UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam2/S24_AmazonOrderProcessing_Hard/doc/S24_AmazonOrderProcessing_Hard_UML.png)
 
 ### JavaDocs
