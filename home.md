@@ -13,3 +13,9 @@ My goal is relearn my skills and proficiency in Java I had 5 years ago when I wa
 ## Oral Exam 2
 * [10-3_Shapes_Easy](10 13_Shapes_Easy)
 * [S5_Scoreboard_Hard](S5_Scoreboard_Hard)
+* [28-14_ModifyFile_Medium](28-14_ModifyFile_Medium)
+* [18-20_MazeTraversal_Hard](18-20_MazeTraversal_Hard)
+* [S21_HangmanGUI_Medium](S21_HangmanGUI_Medium)
+* [S24_AmazonOrderProcessing_Hard](S24_AmazonOrderProcessing_Hard)
+* [S35_GraphAlgos_Hard](S35_GraphAlgos_Hard)
+* [S35_GraphAlgos_Medium](S35_GraphAlgos_Medium)
