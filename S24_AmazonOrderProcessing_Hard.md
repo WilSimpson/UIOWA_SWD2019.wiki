@@ -89,9 +89,34 @@ The Shipping order information printed to the screen must include the following 
 * Only the Delivery Truck nodes should print to the screen and they should print ONLY what is specified in their specifications. This requirement is to allow us to grade this problem easily.
 
 ### User Documentation
+To start the simulation compile and run `AmazonOrderProcessor`. The contents of the delivery being made will print to the screen as they are done. Once all the orders are done being processed and delivered the program will immediately stop. 
+
 
 ### Developer Documentation
-UML Diagram:
+The nodes above also implement a `Node` which implements `Runnable` and connects a single input to an array of output buffers. The `run()` method is implemented as follows:
+
+Nodes with input buffers: 
+1. Infinitely call `doOperations()` until the input buffer sets the upstream to finished.
+2. Infinitely call `doOperations()` until the input buffer is empty
+3. Run `doFinally()`
+4. Sets all output buffers to upstream finished
+5. Stop processing
+
+Nodes without input buffers:
+1. Run `doOperations()`
+2. Run `doFinally()`
+3. Sets all output buffers to upstream finished
+4. Stop processing
+
+A `Buffer` stores all elements T in an `ArrayBlockingQueue` where calls to `putBlocking()` and `getBlocking()` wait until an item can be put or taken into the queue respectively. It also implements a boolean state called `upstreamFinished` which allows all nodes connected to the `Buffer` to know if the upstream node has finished processing data into the queue.
+
+Each non-abstract `Node` is implemented as described above.
+
+`CSVReader` has methods `getNextLine()` that returns the next line in the CSV file and `finishedReading()` which returns true if the CSV file is finished being parsed which allows for easy parsing of CSV files.
+
+Both `Node` and `Buffer` implement anonymous types which are used to processes items through the `Buffer`. In this case `Order`'s are being passed through the `Buffer` and `Node`'s.
+
+UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam2/S24_AmazonOrderProcessing_Hard/doc/S24_AmazonOrderProcessing_Hard_UML.png)
 
 ### JavaDocs
 
