@@ -32,7 +32,7 @@ To start encrypting simply run the program. The program will ask for a message t
 ### Developer Documentation
 The program consists of 2 main classes `OneTimePad` and `Encrypter`. The `Encrypter` class handles all of the encrypting and shifting of the letters. All chars that can be encrypted are within the alphabet in this class and if a character is not within the alphabet it will not be shifted. The `OneTimePad` class handles user input and starting the encryption. It's starts from the `run()` method and starts asking for inputs. If and input is invalid it rejects it and asks for the same input again. `OneTimePadDriver` simply creates an instance of OneTimePad and runs the program.
 
-UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam1/S102_OneTimePad_Easy/doc/UML.png)
+UML Diagram: ![UML Diagram](https://www.github.com/WilSimpson/UIOWA_SWD2019/raw/master/oral_exam1/S102_OneTimePad_Easy/doc/UML.png)
 
 ### JavaDocs
 
