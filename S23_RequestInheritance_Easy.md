@@ -9,7 +9,7 @@ To start the program and see the diagnostic information for different types of r
 ### Developer Documentation
 The program starts in the class `Server` which creates a new instance of `DataGenerator` and creates a new `Stack` containing one of each type of `Request` by using random data created by `DataGenerator`. `DataGenerator` helps create random data for different types of requests through its public methods. Then each request in the stack is popped and information about the class gathered from calls to `toString()` for each request and the information is printed to the console. Finally a summary of the number of each request created is printed to the console. `Request` and all of the classes which are sub-classes of `Request` can be seen in the UML diagram below. `Request` and all of it's sub-classes overload the `toString()` method to return all of the information pertaining to each request. `Request` and all of it's sub-classes also provide a static method `count()` which lists the number of instances created throughout the lifetime of the program. This is achieved by a private static member variable `count` which is incremented in every constructor.
 
-UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam1/S23_RequestInheritance_Easy/doc/UML.png)
+UML Diagram: ![UML Diagram](https://www.github.com/WilSimpson/UIOWA_SWD2019/raw/master/oral_exam1/S23_RequestInheritance_Easy/doc/UML.png)
 
 ### JavaDocs
 
@@ -30,4 +30,4 @@ python3 -m http.server
 
 ### Source Code
 
-[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam1/S23_RequestInheritance_Easy/src)
+[Link to the source code](https://www.github.com/WilSimpson/UIOWA_SWD2019/tree/master/oral_exam1/S23_RequestInheritance_Easy/src)

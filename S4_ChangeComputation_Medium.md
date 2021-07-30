@@ -26,7 +26,7 @@ Running the driver class `ChangeComputation` will create a new instance of `Chan
 
 `Drawer` contains an item price for the drawer and the number of each bill stored in `Currencies` which is randomized with bills inclusively between 0 and 15. `Drawer` has methods to set the item price, print the contents and processes transactions. If any errors occur while processing a transaction then the drawer will not be effected and a `TransactionException` will be thrown. To proccess the transaction efficiently, the drawer uses the largest currency to the smallest currency to give change. If change is unable to be given then an error is thrown. If a transaction is successful the `proccessTransaction(Currencies)` method will return the change to be given and the drawer will be modified accordingly. 
 
-UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam1/S4_ChangeComputation_Medium/doc/UML.png)
+UML Diagram: ![UML Diagram](https://www.github.com/WilSimpson/UIOWA_SWD2019/raw/master/oral_exam1/S4_ChangeComputation_Medium/doc/UML.png)
 
 ### JavaDocs
 
@@ -47,4 +47,4 @@ python3 -m http.server
 
 ### Source Code
 
-[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam1/S4_ChangeComputation_Medium/src)
+[Link to the source code](https://www.github.com/WilSimpson/UIOWA_SWD2019/tree/master/oral_exam1/S4_ChangeComputation_Medium/src)

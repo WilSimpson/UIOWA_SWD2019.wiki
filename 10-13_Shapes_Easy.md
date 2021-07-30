@@ -29,4 +29,4 @@ python3 -m http.server
 [Click Here to View JavaDocs](http://localhost:8000/wsimpson_swd/oral_exam2/10-13_Shapes_Easy/doc/)
 
 ### Source Code
-[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam2/10-13_Shapes_Easy/src)
+[Link to the source code](https://www.github.com/WilSimpson/UIOWA_SWD2019/tree/master/oral_exam2/10-13_Shapes_Easy/src)

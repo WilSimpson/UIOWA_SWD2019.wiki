@@ -20,7 +20,7 @@ When running `GuessNumberDriver` it creates a new `JFrame`, creates a new `Guess
 Upon initialization `GuessNumber` creating the layout of the application which uses `GridLayout` of 5 x 1 containing a `JLabel` which tells the user how to play the game, `JTextField` where the user enters their guess, `JButton` "Guess" where the user clicks when they'd like to make a guess, another `JLabel` giving hints whether their guess is "Too High" or "Too Low" and finally another `JButton` "New Game" which is always hidden unless a game has ended and the user is asked to click if they'd like to start a new game. A new number between `MIN_VALUE` (1) and `MAX_VALUE` (1000) is generated. Action listeners for the text box and the guess button are added to process the guess while the new game button has a action listener that creates a new game by making a call to `newGame(boolean)`. `processGuess()` gets the input from text box and checks if the guess is a valid guess. If it isn't then the hint label reminds the user what to guess between. If a valid guess is given then  `makeGuess(int)` is called which returns a `GuessResult` which is an enum of `CLOSER`, `FURTHER`, `FIRST` and `CORRECT` and also sets the previous guess to the current guess made. The background color and hint label are changed according to the guess and it's result. Once a correct answer is given `toggleView()` toggles the enabled state of the new game button, guess button and guess text box as well as toggling the visibility of the new game button which effectively changes states between a new game screen and a running game.
 
 
-UML Diagram: ![UML Diagaram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam1/12-14_GuessNumber_Medium/doc/UML.png)
+UML Diagram: ![UML Diagaram](https://www.github.com/WilSimpson/UIOWA_SWD2019/raw/master/oral_exam1/12-14_GuessNumber_Medium/doc/UML.png)
 
 ### JavaDocs
 
@@ -41,4 +41,4 @@ python3 -m http.server
 
 ### Source Code
 
-[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam1/12-14_GuessNumber_Medium/src)
+[Link to the source code](https://www.github.com/WilSimpson/UIOWA_SWD2019/tree/master/oral_exam1/12-14_GuessNumber_Medium/src)

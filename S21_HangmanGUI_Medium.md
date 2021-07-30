@@ -23,7 +23,7 @@ The current word being guessed is stored in `word` and the letters that should b
 
 `newGameClicked(ActionEvent)` handles when *File -> New* is clicked. When the method is called it resets the states where necessary and chooses a new word to be guessed.
 
-UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam2/S21_HangmanGUI_Medium/doc/Hangman.uml.png)
+UML Diagram: ![UML Diagram](https://www.github.com/WilSimpson/UIOWA_SWD2019/raw/master/oral_exam2/S21_HangmanGUI_Medium/doc/Hangman.uml.png)
 
 ### JavaDocs
 
@@ -44,4 +44,4 @@ python3 -m http.server
 
 ### Source Code
 
-[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam2/S21_HangmanGUI_Medium/src)
+[Link to the source code](https://www.github.com/WilSimpson/UIOWA_SWD2019/tree/master/oral_exam2/S21_HangmanGUI_Medium/src)

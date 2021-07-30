@@ -4,7 +4,7 @@
 Using ArrayBlockingQueue as a buffer, you will construct a program that will emulate the processing of an order from Amazon.com (or any online order) from when you place the order to when it gets put on the truck for delivery to your home.
 
 Your program will be structured as shown in the tree below:
-![Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam2/S24_AmazonOrderProcessing_Hard/doc/Amazon_Order_Illustration.jpg)
+![Diagram](https://www.github.com/WilSimpson/UIOWA_SWD2019/raw/master/oral_exam2/S24_AmazonOrderProcessing_Hard/doc/Amazon_Order_Illustration.jpg)
 
 Each node must:
 * Run in its own thread
@@ -118,7 +118,7 @@ Both `Node` and `Buffer` implement anonymous types which are used to processes i
 
 `AmazonOrderProcessor` sets up buffer and node ordering as described in the problem statement and adds each node to a `ExecutorServer` thread pool which processes each `Node` on multiple threads.
 
-UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam2/S24_AmazonOrderProcessing_Hard/doc/S24_AmazonOrderProcessing_Hard_UML.png)
+UML Diagram: ![UML Diagram](https://www.github.com/WilSimpson/UIOWA_SWD2019/raw/master/oral_exam2/S24_AmazonOrderProcessing_Hard/doc/S24_AmazonOrderProcessing_Hard_UML.png)
 
 ### JavaDocs
 
@@ -139,4 +139,4 @@ python3 -m http.server
 
 ### Source Code
 
-[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam2/S24_AmazonOrderProcessing_Hard/src)
+[Link to the source code](https://www.github.com/WilSimpson/UIOWA_SWD2019/tree/master/oral_exam2/S24_AmazonOrderProcessing_Hard/src)

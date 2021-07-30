@@ -14,7 +14,7 @@ The controller creates a `DatagramSocket` and connects locally on an open port. 
 `Server` creates a `DatagramSocket` using port 5000 and when `waitForPackets()` is called it runs on a new thread using `SwingUtilities#invokeLater()` and continuously attempts to read data from port 5000. Once a packet is received it is stored locally in memory in the `files` `ArrayList<String>` and lists the packet and files information to the `displayArea`. `Server` uses java swing to create a GUI by extending `JFrame` and adds a `JScrollPane` to the frame where all packet data information that is received will be appended to.
 
 
-UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam2/28-14_ModifyFile_Medium/doc/28-14_ModifyFile_Medium_UML.png)
+UML Diagram: ![UML Diagram](https://www.github.com/WilSimpson/UIOWA_SWD2019/raw/master/oral_exam2/28-14_ModifyFile_Medium/doc/28-14_ModifyFile_Medium_UML.png)
 
 ### JavaDocs
 
@@ -35,4 +35,4 @@ python3 -m http.server
 
 ### Source Code
 
-[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam2/28-14_ModifyFile_Medium/src)
+[Link to the source code](https://www.github.com/WilSimpson/UIOWA_SWD2019/tree/master/oral_exam2/28-14_ModifyFile_Medium/src)

@@ -19,7 +19,7 @@ An `UndirectedGraph` is defined as a list of `Vertex`'s and is created from such
 
 The example program found in `GraphAlgosMediumTest` creates a list of string vertices given the new line seperated words defined in `words.dat` and creates an `EdgeEvaluator` defined in `GraphAlgosMediumTest#getEdgeEvaluator()`. This evaluators two vertices as edges iff their edit distance between the two words is exactly one.
 
-UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam2/S35_GraphAlgos_Medium/doc/GraphAlgosMedium_UML.png)
+UML Diagram: ![UML Diagram](https://www.github.com/WilSimpson/UIOWA_SWD2019/raw/master/oral_exam2/S35_GraphAlgos_Medium/doc/GraphAlgosMedium_UML.png)
 
 ### JavaDocs
 
@@ -40,4 +40,4 @@ python3 -m http.server
 
 ### Source Code
 
-[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam2/S35_GraphAlgos_Medium/src)
+[Link to the source code](https://www.github.com/WilSimpson/UIOWA_SWD2019/tree/master/oral_exam2/S35_GraphAlgos_Medium/src)

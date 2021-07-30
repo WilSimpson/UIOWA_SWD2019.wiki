@@ -9,7 +9,7 @@ To run the program and generate a random circle with it's properties displayed r
 ### Developer Documentation
 The program starts in the `RandomCircleDriver` class and creates a new instance of `RandomCircle` which extends `JFrame` and uses the `CirclePanel` class which extends `JPanel` to handle drawing of the circles. `RandomCircle` sets up the frame, layout, menu, action listeners and creates a new instance of `MyCircle`. To show the frame and finish initialization the `run()` method must be called inside the class. `CirclePanel` handles the drawing via calls to `paintComponent(Graphics)` and creation of the `MyCircle` instances  through initialization or calls to `generateNewCircle()`. `MyCircle` constructor creates a new circle with a minimum and maximum radius between `MIN_RADIUS` and `MAX_RADIUS` defined in the class. The methods such as `getRadius()`, `getDiameter(), `getArea()` and `getCircumference()` calculate these properties for the given radius.
 
-UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam1/22-7_RandomCircle_Easy/doc/UML.png)
+UML Diagram: ![UML Diagram](https://www.github.com/WilSimpson/UIOWA_SWD2019/raw/master/oral_exam1/22-7_RandomCircle_Easy/doc/UML.png)
 
 ### JavaDocs
 
@@ -30,4 +30,4 @@ python3 -m http.server
 
 ### Source Code
 
-[Link to the source code](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/tree/master/oral_exam1/22-7_RandomCircle_Easy/src)
+[Link to the source code](https://www.github.com/WilSimpson/UIOWA_SWD2019/tree/master/oral_exam1/22-7_RandomCircle_Easy/src)
