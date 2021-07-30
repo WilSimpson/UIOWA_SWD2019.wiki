@@ -33,7 +33,7 @@ All classes are defined using an anonymous type to allow for easy implementation
 
 The minimum spanning tree is implemented in `MST` and upon construction it creates the MST from the given non-directed weighted graph using prims algorithm. The edges are stored in a hash map `mst` where the key is a unique vertex in the graph and the value is the lightest `WeightedEdge` it makes with another vertex in the MST. Prim's algorithm is implemented using a priority queue `pq` where indices are sorted based on the lightest edges that immediately connect the the current MST using the hash map `vertexWeight`. The key in the hashmap is a vertex immediately connected to the current MST and the value is the weight of such edge. Then all vertices in the MST is stored in the set of vertices `inMST` where if a value is present it is in the MST.
 
-UML Diagram: ![UML Diagram](https://class-git.engineering.uiowa.edu/swd2020/wsimpson_swd/raw/master/oral_exam2/S35_GraphAlgos_Hard/doc/S35_GraphAlgos_Hard_UML.png)
+UML Diagram: ![UML Diagram](https://www.github.com/WilSimpson/UIOWA_SWD2019/raw/master/oral_exam2/S35_GraphAlgos_Hard/doc/S35_GraphAlgos_Hard_UML.png)
 
 ### JavaDocs
 
